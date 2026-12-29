@@ -61,3 +61,8 @@ Endpoints, thresholds, and the check interval are constants at the top of `probe
 ## Fonts and logo
 
 The page uses Montserrat from `site/assets/fonts/`. `OFL.txt` must stay with the font files. The logo files in `site/assets/` are the approved Sourcemap artwork. The page shows the navy version on light screens and the white version in dark mode.
+
+
+## Ownership
+
+Copyright (c) 2026 Sourcemap Inc. All rights reserved. This repository is proprietary and is not open source. See `LICENSE`.
